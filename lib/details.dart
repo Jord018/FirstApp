@@ -17,6 +17,7 @@ class _DetailsPageState extends State<DetailsPage> {
     return Scaffold(
       appBar: AppBar(
         title: const Text('Details Page'),
+        backgroundColor: Theme.of(context).colorScheme.inversePrimary,
       ),
         body: ListView.builder(
           itemBuilder: (context, index) {
